@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="themeToggle" class="theme-btn">
+      <span class="sun-icon">☀️</span>
+      <span class="moon-icon">🌙</span>
+    </button>
+  </div>
+
+  <div class="container">
+    <div class="quiz-card">
+      <div class="quiz-header">
+        <h1>Quiz Master</h1>
+        <div class="quiz-info">
+          <span id="questionCounter">Question 1/10</span>
+          <span id="scoreDisplay">Score: 0</span>
+        </div>
+      </div>
+
+      <div class="settings-panel" id="settingsPanel">
+        <h3>Quiz Settings</h3>
+        <div class="setting-group">
+          <label for="categorySelect">Category:</label>
+          <select id="categorySelect">
+            <option value="19">Mathematics</option>
+            <option value="18">Computer Science</option>
+            <option value="mixed">Mixed (Math + CS)</option>
+          </select>
+        </div>
+        <div class="setting-group">
+          <label for="difficultySelect">Difficulty:</label>
+          <select id="difficultySelect">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+            <option value="mixed">Mixed</option>
+          </select>
+        </div>
+        <button id="startQuiz" class="btn primary">Start Quiz</button>
+      </div>
+
+            <div class="quiz-content" id="quizContent" style="display: none;">
+                <div class="timer-container">
+                    <div class="timer-bar">
+                        <div class="timer-fill" id="timerFill"></div>
+                    </div>
+                    <span id="timerDisplay">15s</span>
+                </div>
+
+                <div class="question-container">
+                    <h2 id="questionText">Loading question...</h2>
+                </div>
+
+                <div class="options-container" id="optionsContainer">
+                    <!-- Options will be dynamically inserted here -->
+                </div>
+
+                <div class="feedback" id="feedback" style="display: none;">
+                    <p id="feedbackText"></p>
+                </div>
+
+                <div class="quiz-controls">
+                    <button id="nextSetBtn" class="btn secondary" style="display: none;">Next Set</button>
+                    <button id="restartBtn" class="btn primary" style="display: none;">Restart Quiz</button>
+                </div>
+            </div>
+
+      <div class="results" id="results" style="display: none;">
+        <h2>Quiz Complete!</h2>
+        <div class="final-score">
+          <p>Your final score:</p>
+          <span id="finalScore">0/10</span>
+        </div>
+        <div class="score-details">
+          <p id="scorePercentage">0%</p>
+          <p id="scoreMessage">Keep practicing!</p>
+        </div>
+        <button id="playAgainBtn" class="btn primary">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
